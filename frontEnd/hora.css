@@ -15,21 +15,47 @@
 }
 
 .texto-hora {
-    font-size: 3rem;
+    font-size: 50px;
     font-weight: bold;
-    text-shadow: 0px 0px 5px white;
 }
 
 .sdc {
-    font-size: 2rem;
+    font-size: 50px;
     font-weight: 0;
 }
 
 .resultado {
-    font-size: 100px;
+    font-size: 80px;
     padding: 8px;
 }
 
 img{
     border-radius: 50%;
+}
+
+@media (max-width: 1300px){
+    .resultado{
+        font-size: 40px;
+    }
+    .texto-hora, .sdc {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+    .resultado{
+        font-size: 30px;
+    }
+    .texto-hora, .sdc {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .resultado{
+        font-size: 22px;
+    }
+    .texto-hora, .sdc{
+        font-size: 20px;
+    }
 }
